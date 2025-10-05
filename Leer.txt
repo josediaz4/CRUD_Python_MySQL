@@ -1,0 +1,17 @@
+Primero crear el archivo Conexion.py y seguir los pasos, crear una base de datos en el Workbench  (BASE DE DATOS)
+Crear la tabla clientes en el Workbench
+    create database clientesdb;
+    use clientesdb;
+
+
+    create table usuarios(
+    id int auto_increment primary key not null,
+    nombres varchar(50),
+    apellidos varchar(50),
+    sexo varchar(20)
+    );
+
+    insert into usuarios values(null, "Pepe","Grillo","Masculino");
+    select * from usuarios;
+Crear el acrhivo Clientes.py y seguir los pasos     (CONSULTA PARA INGRESAR DATOS EN LA BD)
+Luego crear el archivo PythonMySql.py y seguir los pasos  (INTERFAZ)
